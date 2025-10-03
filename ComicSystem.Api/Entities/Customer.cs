@@ -9,7 +9,6 @@ public class Customer
     public string FullName { get; set; } = string.Empty;
     public string PhoneNumber { get; set; } = string.Empty;
     public DateTime RegistrationDate { get; set; }
-    public string PasswordHash { get; set; } = string.Empty;
 
     public ICollection<Rental> Rentals { get; set; } = new List<Rental>();
 }

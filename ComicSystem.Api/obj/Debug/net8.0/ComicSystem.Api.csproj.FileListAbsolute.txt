@@ -144,3 +144,4 @@ C:\baithi\ComicSystem.Api\obj\Debug\net8.0\refint\ComicSystem.Api.dll
 C:\baithi\ComicSystem.Api\obj\Debug\net8.0\ComicSystem.Api.pdb
 C:\baithi\ComicSystem.Api\obj\Debug\net8.0\ComicSystem.Api.genruntimeconfig.cache
 C:\baithi\ComicSystem.Api\obj\Debug\net8.0\ref\ComicSystem.Api.dll
+C:\baithi\ComicSystem.Api\obj\Debug\net8.0\ComicSystem.Api.sourcelink.json

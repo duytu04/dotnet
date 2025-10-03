@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\baithi\\ComicSystem.Api\\ComicSystem.Api.csproj": {}
+    "C:\\baithi\\comicSystem.Api\\ComicSystem.Api.csproj": {}
   },
   "projects": {
-    "C:\\baithi\\ComicSystem.Api\\ComicSystem.Api.csproj": {
+    "C:\\baithi\\comicSystem.Api\\ComicSystem.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\baithi\\ComicSystem.Api\\ComicSystem.Api.csproj",
+        "projectUniqueName": "C:\\baithi\\comicSystem.Api\\ComicSystem.Api.csproj",
         "projectName": "ComicSystem.Api",
-        "projectPath": "C:\\baithi\\ComicSystem.Api\\ComicSystem.Api.csproj",
+        "projectPath": "C:\\baithi\\comicSystem.Api\\ComicSystem.Api.csproj",
         "packagesPath": "C:\\Users\\WINDOWS 11\\.nuget\\packages\\",
-        "outputPath": "C:\\baithi\\ComicSystem.Api\\obj\\",
+        "outputPath": "C:\\baithi\\comicSystem.Api\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\WINDOWS 11\\AppData\\Roaming\\NuGet\\NuGet.Config"

@@ -29,7 +29,6 @@ public class ComicSystemContext : DbContext
         {
             entity.Property(e => e.FullName).HasMaxLength(255).IsRequired();
             entity.Property(e => e.PhoneNumber).HasMaxLength(15);
-            entity.Property(e => e.PasswordHash).HasMaxLength(512);
         });
 
         modelBuilder.Entity<Rental>(entity =>

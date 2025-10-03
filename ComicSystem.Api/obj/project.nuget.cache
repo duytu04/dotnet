@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "OVyjsRGSMgA=",
+  "dgSpecHash": "GRIbjrb/qIY=",
   "success": true,
-  "projectFilePath": "C:\\baithi\\ComicSystem.Api\\ComicSystem.Api.csproj",
+  "projectFilePath": "C:\\baithi\\comicSystem.Api\\ComicSystem.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\WINDOWS 11\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
     "C:\\Users\\WINDOWS 11\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
